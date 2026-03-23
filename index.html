@@ -1,0 +1,136 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Upskill - Learn Skills Online</title> 
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+
+<body> 
+
+<div class="main"> 
+
+    <!-- NAVBAR -->
+    <div class="navbar"> 
+        <div class="icon"> 
+            <h2 class="logo">Upskill</h2> 
+        </div> 
+
+        <div class="menu"> 
+            <ul> 
+                <li><a href="index.html" class="active">HOME</a></li> 
+                <li><a href="about.html">ABOUT</a></li> 
+                <li><a href="courses.html">COURSES</a></li> 
+                <li><a href="contact.html">CONTACT</a></li> 
+            </ul>
+        </div> 
+
+        <div class="search"> 
+            <input class="srch" type="search" placeholder="Type to search"> 
+            <button class="btn">Search</button> 
+        </div> 
+    </div> 
+
+    <!-- BODY -->
+    <div class="content">        
+        <h1><span>E-Learning Platform</span></h1> 
+        <p class="par">Discover the most exciting online courses</p> 
+        <button class="cn" onclick="focusForm()">JOIN US</button> 
+
+        <!-- LOGIN -->
+        <div class="form"> 
+            <h2>Login Here</h2> 
+
+            <input id="name" type="text" placeholder="Enter Name Here" required>
+
+            <input id="email" type="email" placeholder="Enter Email Here" required> 
+            <span class="error" id="emailerror"></span>
+
+            <input id="password" type="password" placeholder="Enter Password Here" required> 
+            <span class="error" id="passworderror"></span>
+
+            <input id="confirmPassword" type="password" placeholder="Confirm Password" required>
+            <span class="error" id="confirmpassworderror"></span>
+
+            <button type="button" onclick="form_submit()" class="btnn">Login</button> 
+
+            <p class="liw"><b>Or</b> Log in with</p> 
+
+            <div class="icons"> 
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a> 
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a> 
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a> 
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a> 
+                <a href="#"><ion-icon name="logo-skype"></ion-icon></a> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+
+<!-- COURSES -->
+<div class="heading">
+    Top courses in 
+    <a href="courses.html" target="_blank">Artificial Intelligence(AI)</a>
+</div>
+
+<div class="courses">
+
+    <a href="courses.html#course1">
+        <div class="course">
+            <div class="img"><img src="s1.jpg" alt="AI Course"></div>
+            <div class="course-content">
+                <p class="course-title">Complete AI Automation And <br> Agentic AI Bootcamp</p>
+                <p class="source">KRISHAI Technologies</p>
+                <div class="rating">
+                    4.5
+                    <i class="fa-solid fa-star"></i>         
+                    <i class="fa-solid fa-star"></i>      
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>    
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="price">₹479 <span class="old-price"><s>₹799</s></span></p>
+            </div>
+        </div>
+    </a>
+
+    <a href="courses.html#course2">
+        <div class="course">
+            <div class="img"><img src="s2.jpg" alt="AI Engineer Course"></div>
+            <div class="course-content">
+                <p class="course-title">AI Engineer Course 2026</p>
+                <p class="source">365 Careers</p>
+                <p class="rating">4.6</p>
+                <p class="price">₹479 <span class="old-price"><s>₹3000</s></span></p>
+            </div>
+        </div>
+    </a>
+
+</div>
+
+<!-- LOGIN SUCCESS -->
+<div class="login-msg">
+    <p>Login Successfully</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h2 class="logo">Upskill</h2> 
+    <p>Learn. Build. Grow.</p>
+    <p>© 2026 Upskill, Inc.</p>
+</footer>
+
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+<script src="script.js"></script> 
+
+</body> 
+</html>

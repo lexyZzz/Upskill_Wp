@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upskill - Courses</title>
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="courses.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="navbar"> 
+<div class="icon"><h2 class="logo">Upskill</h2></div> 
+
+<div class="menu"> 
+<ul> 
+<li><a href="index.html">HOME</a></li> 
+<li><a href="about.html">ABOUT</a></li> 
+<li><a href="courses.html" class="active">COURSES</a></li> 
+<li><a href="contact.html">CONTACT</a></li> 
+</ul>
+</div> 
+
+<div class="search"> 
+<input class="srch" type="search" placeholder="Type to search"> 
+<button class="btn">Search</button> 
+</div> 
+</div> 
+
+<div class="course">
+<h2>Our Courses</h2>
+<p class="intro-text">We offer a range of courses designed to help you build practical skills and advance your knowledge.</p>
+
+<div class="course-container">
+
+<!-- COURSE 1 -->
+<div class="course-card" id="course1">
+<div class="course">
+<div class="img"><img src="s1.jpg" alt="AI Bootcamp"></div>
+<div class="course-content">
+<p class="course-title">Complete AI Automation & Agentic AI Bootcamp</p>
+
+<div class="rating">
+4.5
+<i class="fa-solid fa-star"></i>         
+<i class="fa-solid fa-star"></i>      
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>    
+<i class="fa-solid fa-star-half-stroke"></i>
+</div>
+
+<p class="price">₹479 <span class="old-price"><s>₹799</s></span></p>
+
+</div>
+</div>
+
+<div class="info">
+<div class="duration">28 hrs</div>
+<button type="button" onclick="enroll_submit()" class="register">Enroll</button>
+</div>
+</div>
+
+<!-- COURSE 2 -->
+<div class="course-card" id="course2">
+<div class="course">
+<div class="img"><img src="s2.jpg" alt="AI Engineer"></div>
+<div class="course-content">
+<p class="course-title">AI Engineer Course 2026</p>
+
+<div class="rating">
+4.6
+<i class="fa-solid fa-star"></i>         
+<i class="fa-solid fa-star"></i>      
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-star"></i>    
+<i class="fa-solid fa-star-half-stroke"></i>
+</div>
+
+<p class="price">₹479 <span class="old-price"><s>₹3000</s></span></p>
+
+</div>
+</div>
+
+<div class="info">
+<div class="duration">29.5 hrs</div>
+<button type="button" onclick="enroll_submit()" class="register">Enroll</button>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="enroll-msg">
+<p>Enroll Successful</p>
+</div>
+
+<footer>
+<h2 class="logo">Upskill</h2>
+<p>Learn. Build. Grow.</p>
+<p>© 2026 Upskill, Inc.</p>
+</footer>
+
+<script src="courses.js"></script>
+
+</body>
+</html>
